@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover the Collection | AMIYLA Abaya</title>
+
+    <meta name="description"
+        content="Discover expressive abayas, playful prints and thoughtfully styled modest fashion at AMIYLA Abaya.">
+
+    <meta name="theme-color" content="#f8f4ef">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+
+
+
+    
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- LOGO -->
+            <a href="index.html" class="brand-logo" aria-label="AMIYLA homepage">
+                <span class="logo-name">AMIYLA</span>
+                <span class="logo-subtitle">Abaya</span>
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link">Our Story</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+
+            <!-- HEADER ACTIONS -->
+            <div class="header-actions">
+
+                <a href="shop.html" class="header-shop-link">
+                    Explore Collection
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+                <!-- MOBILE MENU -->
+                <details class="mobile-menu">
+                    <summary aria-label="Open navigation menu">
+                        <span></span>
+                        <span></span>
+                    </summary>
+
+                    <nav aria-label="Mobile navigation">
+                        <a href="index.html">Home</a>
+                        <a href="shop.html">Shop</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </details>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- SHOP HERO -->
+        <section class="shop-hero">
+
+            <div class="shop-hero-content">
+
+                <p class="section-eyebrow">WELCOME TO AMIYLA</p>
+
+                <h1>
+                    Find your kind of <em>whimsy.</em>
+                </h1>
+
+                <p>
+                    Thoughtfully styled, beautifully expressive
+                    and made for the woman who loves to be herself.
+                    There's a little something waiting for you.
+                </p>
+
+                <a href="#collection" class="shop-hero-link">
+                    Explore the collection ↓
+                </a>
+
+            </div>
+
+            <div class="shop-hero-decoration">
+                <span>THE ART OF BEING YOU</span>
+            </div>
+
+        </section>
+
+
+        <!-- COLLECTION INTRODUCTION -->
+        <section class="shop-intro" id="collection">
+
+            <p class="section-eyebrow">A LITTLE SOMETHING SPECIAL</p>
+
+            <h2>Pieces with <em>personality.</em></h2>
+
+            <p>
+                Explore our world of prints, colours and
+                distinctive modest fashion. Take your time.
+                Your next favourite piece might be right here.
+            </p>
+
+        </section>
+
+
+        <!-- COLLECTION CATEGORIES -->
+        <section class="shop-categories-section">
+
+            <div class="shop-category-list" id="category-filters">
+
+                <button class="category-filter active"
+                    data-category="all">
+                    All pieces
+                </button>
+
+                <button class="category-filter"
+                    data-category="polka">
+                    The Polka Edit
+                </button>
+
+                <button class="category-filter"
+                    data-category="printed">
+                    The Print Edit
+                </button>
+
+                <button class="category-filter"
+                    data-category="signature">
+                    The Signature Edit
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCT CATALOGUE -->
+        <section class="shop-products-section">
+
+            <div class="shop-toolbar">
+
+                <div class="shop-results">
+                    <p class="section-eyebrow">THE AMIYLA EDIT</p>
+                    <span id="product-count">0 pieces</span>
+                </div>
+
+                <div class="shop-tools">
+
+                    <label class="search-box">
+                        <span aria-hidden="true">⌕</span>
+
+                        <input
+                            type="search"
+                            id="product-search"
+                            placeholder="Find something lovely..."
+                            aria-label="Search products">
+                    </label>
+
+                    <select id="color-filter"
+                        aria-label="Filter products by colour">
+
+                        <option value="all">All colours</option>
+
+                    </select>
+
+                    <select id="sort-filter"
+                        aria-label="Sort products">
+
+                        <option value="default">Sort: Featured</option>
+                        <option value="name-asc">Name: A–Z</option>
+                        <option value="name-desc">Name: Z–A</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="product-grid" id="product-grid">
+                <!-- Product cards generated by JavaScript -->
+            </div>
+
+
+            <div class="shop-empty" id="shop-empty" hidden>
+
+                <span class="empty-symbol">♡</span>
+
+                <h3>Nothing here just yet.</h3>
+
+                <p>
+                    We couldn't find a match.
+                    Try another search or explore all our pieces.
+                </p>
+
+                <button id="reset-filters" class="reset-filter-btn">
+                    Explore all pieces
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRAND MESSAGE -->
+        <section class="shop-message">
+
+            <p class="section-eyebrow">A NOTE FROM AMIYLA</p>
+
+            <h2>
+                Your style. Your story.
+                <em>Your AMIYLA.</em>
+            </h2>
+
+            <p>
+                We believe modest fashion can be expressive,
+                playful and wonderfully individual.
+                Thank you for exploring our little world.
+            </p>
+
+            <span class="shop-message-heart">♡</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- PRODUCT SELECTION DIALOG -->
+    <dialog class="product-dialog" id="product-dialog">
+
+        <button class="dialog-close" id="dialog-close"
+            aria-label="Close product details">
+            ×
+        </button>
+
+        <div class="dialog-content" id="dialog-content">
+            <!-- Product details generated by JavaScript -->
+        </div>
+
+    </dialog>
+
+
+    <!-- FOOTER: KEEP CONSISTENT WITH HOMEPAGE -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand-logo">
+                    <span class="logo-name">AMIYLA</span>
+                    <span class="logo-subtitle">Abaya</span>
+                </a>
+
+                <p>For the whimsical her.</p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">Our Story</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Connect</h3>
+                <a href="https://www.instagram.com/amiylaabaya/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Instagram ↗
+                </a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Discover</h3>
+                <p>Expressive modest fashion, thoughtfully styled.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="current-year">2026</span>
+                AMIYLA Abaya. All rights reserved.
+            </p>
+
+            <p>For the whimsical her. ♡</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/shop.js" defer></script>
+
+</body>
+</html>
